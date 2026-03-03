@@ -1,0 +1,28 @@
+{
+  "name": "internship-backend",
+  "version": "1.0.0",
+  "description": "Backend Developer Internship Assignment API",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "express-validator": "*",
+    "jsonwebtoken": "*",
+    "mongoose": "*",
+    "morgan": "*",
+    "swagger-jsdoc": "*",
+    "swagger-ui-express": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  }
+}
